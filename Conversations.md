@@ -1,4 +1,6 @@
 ### Conversations
+***
+
 Conversations that convey the results of modeled text analysis can deliver the results of analysis to text and speech input. It is processed by KT AI server using GRPC protocol and provided as a calling function in aimakerskitutil module. A detailed description of the GRPC API can be found in the GRPC API specification. The following is sample code that passes the results of the analysis to the text input. 
 1. Text conversation
 
