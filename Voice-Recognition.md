@@ -1,6 +1,5 @@
 # Voice Recognition
 
-***
 Voice recognition sends the voice data captured by the microphone to the KT AI server, and the server processes the voice recognition and delivers the result. The Voice recognition stream is delivered to the KT AI server using a protocol called GRPC and is provided by the call function in the “aimakerskitutil” module. A detailed description of the GRPC API can be found in (ㅇㅇ). An example is “ex2_stttest.js” and is described below. The following example uses AI.Makers.Kit Voice recognition.
 
 `
